@@ -11,7 +11,7 @@ const handlers = {
   handleArray: array => {
     const {length} = array
 
-    // Init array
+    // Initialize array with default length
     const copy = array.constructor(length)
 
     for (let i = 0; i < length; i++) {
